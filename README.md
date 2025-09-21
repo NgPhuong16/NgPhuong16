@@ -12,7 +12,7 @@ Hi 👋, I'm Nguyễn Ngọc Phương
 ---
 
 ### 📫 Connect with me
-[LinkedIn](www.linkedin.com/in/phuongnguyen160403) | [GitHub](https://github.com/NgPhuong16)
+[LinkedIn](https://www.linkedin.com/in/phuongnguyen160403/) | [GitHub](https://github.com/NgPhuong16)
 
 ---
 
